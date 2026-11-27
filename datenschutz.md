@@ -11,7 +11,7 @@ permalink: /datenschutz/
 
 ## Datenschutzerklärung für die App „Tier-Giftampel“
 
-Stand: Oktober 2026
+Stand: November 2026
 
 ### 1. Verantwortlicher
 
@@ -113,6 +113,8 @@ Tippst du bei einem Notfall-Kontakt auf „Anrufen“, wird die Nummer an die Te
 
 Nur wenn du „Daten weitergeben“ selbst startest, erstellt die App eine Datei mit deinen Produkten, Fotos und eigenen Rezepten – auf Wunsch auch mit Notfall-Kontakten und Tier-Karteikarten. Du entscheidest, auf welchem Weg und an wen du sie schickst. Für die Übertragung gelten die Bedingungen des gewählten Dienstes (z. B. Google Quick Share, WhatsApp, dein E-Mail-Anbieter). Bitte gib die Datei nur an Personen weiter, denen du vertraust.
 
+**Einzelne Rezepte teilen:** Ein Rezept kannst du einzeln als Text-Nachricht, als PDF oder als Datei für die Tier-Giftampel teilen (bei eigenen Rezepten mit Foto und gegebenenfalls Original-PDF), per WhatsApp, E-Mail, Quick Share oder eine andere App deiner Wahl. Als PDF kannst du es auch auf deinem Handy speichern. Das geschieht nur, wenn du es selbst antippst. Öffnet jemand die Datei mit der Tier-Giftampel, wird das Rezept nur auf seinem Handy gespeichert.
+
 **Suchplakat:** Erstellst du ein Suchplakat, entsteht auf dem Handy eine PDF-Datei mit Foto, Name, Rasse, Alter, Gewicht, Aussehen, den Angaben zum Verschwinden und der Telefonnummer, die du einträgst. Die Chipnummer steht nicht darauf. Die Telefonnummer wird für das nächste Plakat auf dem Handy gemerkt. Das Plakat verlässt das Handy nur, wenn du es selbst teilst oder druckst – dann ist es für alle sichtbar, die es sehen.
 
 ### 12. Kontakt per E-Mail
@@ -158,7 +160,20 @@ Der Landesbeauftragte für den Datenschutz und die Informationsfreiheit Rheinlan
 Hintere Bleiche 34, 55116 Mainz  
 E-Mail: poststelle@datenschutz.rlp.de · Webseite: https://www.datenschutz.rlp.de/
 
-### 19. Änderungen
+### 19. iPhone-Version (Web-App)
+
+Für das iPhone gibt es eine eingeschränkte Fassung der Tier-Giftampel als **Web-App** unter tier-giftampel.github.io/giftampel/app/. Sie läuft im Browser (z. B. Safari) und lässt sich über „Zum Home-Bildschirm“ wie eine App ablegen. Sie enthält nur die Giftliste, die Strichcode-Prüfung und die Notfall-Kontakte.
+
+- **Bereitstellung:** Die Web-App wird wie diese Webseite über GitHub Pages geladen (siehe Punkt 14). Damit sie auch ohne Internet funktioniert, legt dein Browser die Dateien der App und die Giftliste auf deinem Gerät ab.
+- **Auf deinem Gerät gespeichert:** Sprache, Hund/Katze, ob du den Hinweis beim ersten Start bestätigt hast, und deine **Notfall-Kontakte**. Diese Angaben liegen im Speicher deines Browsers für diese Seite. Es gibt **keine Cookies**. Der Entwickler hat darauf **keinen Zugriff**. Löschen kannst du sie, indem du die Website-Daten in den Einstellungen deines Browsers löschst (Safari: Einstellungen → Safari → Erweitert → Website-Daten).
+- **Kamera:** Beim Scannen fragt der Browser um Erlaubnis. Das Kamerabild wird **nur auf dem Gerät** ausgewertet, um die Ziffern zu lesen. Es wird weder gespeichert noch übertragen.
+- **Open Food Facts:** Beim Prüfen eines Strichcodes ruft dein Browser die Produktdaten **direkt** bei Open Food Facts bzw. Open Pet Food Facts ab (siehe Punkt 4). Übertragen werden der **Strichcode** und technisch notwendige Daten wie deine **IP-Adresse**, Datum und Uhrzeit sowie die übliche Kennung deines Browsers. Produktbilder werden von deren Servern geladen.
+- **Anrufen:** „Anrufen“ übergibt die Nummer an die Telefon-Funktion deines Geräts.
+- Die Web-App enthält **keine Werbung**, **keine Tracker**, keine Statistik und lädt **keine fremden Schriften oder Programmteile**.
+
+Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO – die Abfrage erfolgt nur, weil du sie auslöst. Das Speichern auf deinem Gerät ist für die von dir gewünschte Funktion unbedingt erforderlich (§ 25 Abs. 2 Nr. 2 TDDDG).
+
+### 20. Änderungen
 
 Wenn sich die App ändert, wird diese Erklärung angepasst. Es gilt die jeweils hier veröffentlichte Fassung.
 
@@ -168,7 +183,7 @@ Wenn sich die App ändert, wird diese Erklärung angepasst. Es gilt die jeweils 
 
 ## Informativa sulla privacy dell'app «Tier-Giftampel»
 
-Aggiornata a: ottobre 2026
+Aggiornata a: novembre 2026
 
 ### 1. Titolare del trattamento
 
@@ -270,6 +285,8 @@ Se tocchi «Chiama» per un contatto di emergenza, il numero viene passato all'a
 
 Solo se avvii tu «Condividi dati», l'app crea un file con i tuoi prodotti, le foto e le tue ricette – se lo desideri anche con i contatti di emergenza e le schede degli animali. Decidi tu come e a chi inviarlo. Per la trasmissione valgono le condizioni del servizio scelto (ad es. Google Quick Share, WhatsApp, il tuo fornitore di e-mail). Condividi il file solo con persone di cui ti fidi.
 
+**Condividere singole ricette:** Puoi condividere una ricetta singolarmente come messaggio di testo, come PDF o come file per Tier-Giftampel (per le ricette proprie con foto ed eventualmente il PDF originale), tramite WhatsApp, e-mail, Quick Share o un'altra app a tua scelta. Come PDF puoi anche salvarla sul telefono. Avviene solo se lo tocchi tu. Se qualcuno apre il file con Tier-Giftampel, la ricetta viene salvata solo sul suo telefono.
+
 **Volantino di ricerca:** se crei un volantino, sul telefono viene generato un file PDF con foto, nome, razza, età, peso, aspetto, i dati sulla scomparsa e il numero di telefono che inserisci. Il numero di microchip non compare. Il numero di telefono viene memorizzato sul telefono per il volantino successivo. Il volantino lascia il telefono solo se lo condividi o lo stampi tu – da quel momento è visibile a chiunque lo veda.
 
 ### 12. Contatto via e-mail
@@ -315,7 +332,20 @@ Der Landesbeauftragte für den Datenschutz und die Informationsfreiheit Rheinlan
 Hintere Bleiche 34, 55116 Mainz  
 E-Mail: poststelle@datenschutz.rlp.de · Webseite: https://www.datenschutz.rlp.de/
 
-### 19. Modifiche
+### 19. Versione per iPhone (web app)
+
+Per iPhone esiste una versione ridotta di Tier-Giftampel come **web app** all'indirizzo tier-giftampel.github.io/giftampel/app/. Funziona nel browser (ad es. Safari) e con «Aggiungi alla schermata Home» si può usare come un'app. Contiene solo l'elenco dei veleni, il controllo del codice a barre e i contatti di emergenza.
+
+- **Pubblicazione:** la web app viene caricata, come questo sito, tramite GitHub Pages (vedi punto 14). Per funzionare anche senza internet, il browser salva i file dell'app e l'elenco dei veleni sul tuo dispositivo.
+- **Salvati sul tuo dispositivo:** lingua, cane/gatto, se hai confermato l'avviso al primo avvio e i tuoi **contatti di emergenza**. Questi dati si trovano nella memoria del browser per questo sito. **Non ci sono cookie.** Lo sviluppatore **non ha accesso** a questi dati. Puoi cancellarli eliminando i dati dei siti web nelle impostazioni del browser (Safari: Impostazioni → Safari → Avanzate → Dati dei siti web).
+- **Fotocamera:** per la scansione il browser chiede il permesso. L'immagine della fotocamera viene analizzata **solo sul dispositivo** per leggere le cifre. Non viene né salvata né trasmessa.
+- **Open Food Facts:** quando controlli un codice a barre, il browser richiede i dati del prodotto **direttamente** a Open Food Facts o Open Pet Food Facts (vedi punto 4). Vengono trasmessi il **codice a barre** e i dati tecnicamente necessari come il tuo **indirizzo IP**, data e ora e il normale identificativo del browser. Le immagini dei prodotti vengono caricate dai loro server.
+- **Chiamare:** «Chiama» passa il numero alla funzione telefono del tuo dispositivo.
+- La web app **non contiene pubblicità**, **né tracker**, né statistiche e **non carica caratteri o componenti di terzi**.
+
+Base giuridica: art. 6, par. 1, lett. b GDPR – la richiesta avviene solo perché la avvii tu. Il salvataggio sul tuo dispositivo è strettamente necessario per la funzione da te richiesta (§ 25, comma 2, n. 2 TDDDG tedesco; art. 5, par. 3 della direttiva ePrivacy).
+
+### 20. Modifiche
 
 Se l'app cambia, questa informativa verrà aggiornata. Vale la versione pubblicata su questa pagina.
 
@@ -325,7 +355,7 @@ Se l'app cambia, questa informativa verrà aggiornata. Vale la versione pubblica
 
 ## Privacy policy for the app “Tier-Giftampel”
 
-Last updated: October 2026
+Last updated: November 2026
 
 ### 1. Controller
 
@@ -427,6 +457,8 @@ If you tap “Call” for an emergency contact, the number is passed to your pho
 
 Only if you start “Share data” yourself does the app create a file with your products, photos and own recipes – and, if you wish, your emergency contacts and pet cards. You decide how and to whom you send it. The terms of the service you choose apply to the transfer (e.g. Google Quick Share, WhatsApp, your e-mail provider). Please only share the file with people you trust.
 
+**Sharing single recipes:** You can share a recipe on its own as a text message, as a PDF or as a file for Tier-Giftampel (for your own recipes with photo and, if present, the original PDF), via WhatsApp, e-mail, Quick Share or another app of your choice. As a PDF you can also save it on your phone. This only happens when you tap it yourself. If someone opens the file with Tier-Giftampel, the recipe is stored only on their phone.
+
 **Missing poster:** if you create a missing poster, a PDF file is generated on the phone with photo, name, breed, age, weight, appearance, the details of the disappearance and the phone number you enter. The microchip number is not included. The phone number is remembered on the phone for the next poster. The poster only leaves the phone if you share or print it yourself – from then on it is visible to anyone who sees it.
 
 ### 12. Contact by e-mail
@@ -472,7 +504,20 @@ Der Landesbeauftragte für den Datenschutz und die Informationsfreiheit Rheinlan
 Hintere Bleiche 34, 55116 Mainz  
 E-Mail: poststelle@datenschutz.rlp.de · Webseite: https://www.datenschutz.rlp.de/
 
-### 19. Changes
+### 19. iPhone version (web app)
+
+For iPhone there is a reduced version of Tier-Giftampel as a **web app** at tier-giftampel.github.io/giftampel/app/. It runs in the browser (e.g. Safari) and can be placed on the home screen like an app via “Add to Home Screen”. It only contains the poison list, the barcode check and the emergency contacts.
+
+- **Delivery:** like this website, the web app is loaded via GitHub Pages (see point 14). So that it also works offline, your browser stores the app files and the poison list on your device.
+- **Stored on your device:** language, dog/cat, whether you confirmed the notice at first start, and your **emergency contacts**. This data is kept in your browser's storage for this site. There are **no cookies**. The developer has **no access** to it. You can delete it by clearing the website data in your browser settings (Safari: Settings → Safari → Advanced → Website Data).
+- **Camera:** when scanning, the browser asks for permission. The camera image is analysed **only on the device** to read the digits. It is neither stored nor transmitted.
+- **Open Food Facts:** when you check a barcode, your browser requests the product data **directly** from Open Food Facts or Open Pet Food Facts (see point 4). The **barcode** and technically necessary data such as your **IP address**, date and time and the usual identifier of your browser are transmitted. Product images are loaded from their servers.
+- **Calling:** “Call” passes the number to the phone function of your device.
+- The web app contains **no advertising**, **no trackers**, no statistics and loads **no third-party fonts or code**.
+
+Legal basis: Art. 6(1)(b) GDPR – the request only happens because you trigger it. Storing data on your device is strictly necessary for the function you requested (Section 25(2) no. 2 of the German TDDDG; Art. 5(3) of the ePrivacy Directive).
+
+### 20. Changes
 
 If the app changes, this policy will be updated. The version published on this page applies.
 
@@ -482,7 +527,7 @@ If the app changes, this policy will be updated. The version published on this p
 
 ## “Tier-Giftampel” uygulaması için gizlilik politikası
 
-Son güncelleme: Ekim 2026
+Son güncelleme: Kasım 2026
 
 ### 1. Veri sorumlusu
 
@@ -584,6 +629,8 @@ Bir acil durum kişisinde “Ara” düğmesine dokunduğunuzda numara telefonun
 
 Uygulama, yalnızca “Veri gönder / al” işlevini kendiniz başlattığınızda ürünlerinizi, fotoğraflarınızı ve kendi tariflerinizi içeren bir dosya oluşturur – isterseniz acil durum kişilerini ve hayvan kartlarını da içerecek şekilde. Dosyayı hangi yolla ve kime göndereceğinize siz karar verirsiniz. Aktarım için seçtiğiniz hizmetin (ör. Google Quick Share, WhatsApp, e-posta sağlayıcınız) koşulları geçerlidir. Lütfen dosyayı yalnızca güvendiğiniz kişilere iletin.
 
+**Tek tek tarif paylaşma:** Bir tarifi tek başına metin mesajı, PDF veya Tier-Giftampel için dosya olarak (kendi tariflerinizde fotoğraf ve varsa orijinal PDF ile) WhatsApp, e-posta, Quick Share veya seçtiğiniz başka bir uygulama üzerinden paylaşabilirsiniz. PDF olarak telefonunuza da kaydedebilirsiniz. Bu yalnızca siz dokunduğunuzda gerçekleşir. Biri dosyayı Tier-Giftampel ile açarsa tarif yalnızca onun telefonunda saklanır.
+
 **Kayıp ilanı:** Bir kayıp ilanı oluşturduğunuzda telefonda; fotoğraf, ad, ırk, yaş, kilo, görünüm, kaybolmaya ilişkin bilgiler ve girdiğiniz telefon numarasını içeren bir PDF dosyası oluşturulur. Çip numarası ilanda yer almaz. Telefon numarası bir sonraki ilan için telefonda hatırlanır. İlan telefondan yalnızca onu kendiniz paylaştığınızda veya yazdırdığınızda çıkar – bu durumda onu gören herkes tarafından görülebilir.
 
 ### 12. E-posta ile iletişim
@@ -629,7 +676,20 @@ Der Landesbeauftragte für den Datenschutz und die Informationsfreiheit Rheinlan
 Hintere Bleiche 34, 55116 Mainz  
 E-posta: poststelle@datenschutz.rlp.de · Web sitesi: https://www.datenschutz.rlp.de/
 
-### 19. Değişiklikler
+### 19. iPhone sürümü (web uygulaması)
+
+iPhone için Tier-Giftampel'in sınırlı bir sürümü **web uygulaması** olarak tier-giftampel.github.io/giftampel/app/ adresinde bulunur. Tarayıcıda (ör. Safari) çalışır ve „Ana Ekrana Ekle“ ile bir uygulama gibi yerleştirilebilir. Yalnızca zehir listesini, barkod kontrolünü ve acil durum kişilerini içerir.
+
+- **Sunum:** Web uygulaması bu web sitesi gibi GitHub Pages üzerinden yüklenir (bkz. madde 14). İnternetsiz de çalışabilmesi için tarayıcınız uygulama dosyalarını ve zehir listesini cihazınıza kaydeder.
+- **Cihazınızda saklananlar:** dil, köpek/kedi, ilk açılıştaki uyarıyı onaylayıp onaylamadığınız ve **acil durum kişileriniz**. Bu bilgiler tarayıcınızın bu siteye ait belleğinde durur. **Çerez yoktur.** Geliştiricinin bunlara **erişimi yoktur**. Tarayıcı ayarlarında web sitesi verilerini silerek bunları silebilirsiniz (Safari: Ayarlar → Safari → İleri Düzey → Web Sitesi Verileri).
+- **Kamera:** Tarama sırasında tarayıcı izin ister. Kamera görüntüsü rakamları okumak için **yalnızca cihazda** değerlendirilir. Ne kaydedilir ne de gönderilir.
+- **Open Food Facts:** Bir barkodu kontrol ettiğinizde tarayıcınız ürün verilerini **doğrudan** Open Food Facts veya Open Pet Food Facts'ten alır (bkz. madde 4). **Barkod** ile **IP adresiniz**, tarih ve saat ve tarayıcınızın olağan tanıtıcısı gibi teknik olarak gerekli veriler gönderilir. Ürün resimleri onların sunucularından yüklenir.
+- **Arama:** „Ara“ numarayı cihazınızın telefon işlevine iletir.
+- Web uygulamasında **reklam**, **izleyici** ve istatistik yoktur; **üçüncü taraf yazı tipi veya program parçası yüklenmez**.
+
+Hukuki dayanak: GVKY (GDPR) md. 6/1-b – sorgu yalnızca siz başlattığınız için yapılır. Cihazınıza kaydetme, istediğiniz işlev için kesinlikle gereklidir (Alman TDDDG § 25/2 no. 2; e-Gizlilik Direktifi md. 5/3).
+
+### 20. Değişiklikler
 
 Uygulama değiştiğinde bu politika güncellenir. Her zaman burada yayımlanan güncel sürüm geçerlidir.
 
@@ -639,7 +699,7 @@ Uygulama değiştiğinde bu politika güncellenir. Her zaman burada yayımlanan 
 
 ## Πολιτική απορρήτου για την εφαρμογή «Tier-Giftampel»
 
-Τελευταία ενημέρωση: Οκτώβριος 2026
+Τελευταία ενημέρωση: Νοέμβριος 2026
 
 ### 1. Υπεύθυνος επεξεργασίας
 
@@ -741,6 +801,8 @@ E-mail: tier.giftampel@gmail.com
 
 Μόνο όταν ξεκινάτε εσείς οι ίδιοι την «Αποστολή / λήψη δεδομένων», η εφαρμογή δημιουργεί ένα αρχείο με τα προϊόντα, τις φωτογραφίες και τις δικές σας συνταγές – αν το επιθυμείτε, και με τις επαφές έκτακτης ανάγκης και τις καρτέλες των ζώων. Εσείς αποφασίζετε με ποιον τρόπο και σε ποιον θα το στείλετε. Για τη διαβίβαση ισχύουν οι όροι της υπηρεσίας που επιλέγετε (π.χ. Google Quick Share, WhatsApp, ο πάροχος e-mail σας). Παρακαλούμε να δίνετε το αρχείο μόνο σε άτομα που εμπιστεύεστε.
 
+**Κοινοποίηση μεμονωμένων συνταγών:** Μπορείτε να κοινοποιήσετε μια συνταγή μεμονωμένα ως μήνυμα κειμένου, ως PDF ή ως αρχείο για το Tier-Giftampel (για δικές σας συνταγές με φωτογραφία και, αν υπάρχει, το αρχικό PDF), μέσω WhatsApp, e-mail, Quick Share ή άλλης εφαρμογής της επιλογής σας. Ως PDF μπορείτε επίσης να την αποθηκεύσετε στο κινητό σας. Αυτό γίνεται μόνο όταν το πατήσετε εσείς. Αν κάποιος ανοίξει το αρχείο με το Tier-Giftampel, η συνταγή αποθηκεύεται μόνο στο δικό του κινητό.
+
 **Αφίσα αναζήτησης:** Όταν δημιουργείτε μια αφίσα αναζήτησης, δημιουργείται στο κινητό ένα αρχείο PDF με φωτογραφία, όνομα, φυλή, ηλικία, βάρος, εμφάνιση, τα στοιχεία για την εξαφάνιση και τον αριθμό τηλεφώνου που καταχωρίζετε. Ο αριθμός μικροτσίπ δεν αναγράφεται. Ο αριθμός τηλεφώνου απομνημονεύεται στο κινητό για την επόμενη αφίσα. Η αφίσα φεύγει από το κινητό μόνο αν τη μοιραστείτε ή την εκτυπώσετε εσείς οι ίδιοι – τότε είναι ορατή σε όλους όσοι τη βλέπουν.
 
 ### 12. Επικοινωνία μέσω e-mail
@@ -786,7 +848,20 @@ Der Landesbeauftragte für den Datenschutz und die Informationsfreiheit Rheinlan
 Hintere Bleiche 34, 55116 Mainz  
 E-mail: poststelle@datenschutz.rlp.de · Ιστότοπος: https://www.datenschutz.rlp.de/
 
-### 19. Αλλαγές
+### 19. Έκδοση για iPhone (web app)
+
+Για το iPhone υπάρχει μια περιορισμένη έκδοση της Tier-Giftampel ως **web app** στη διεύθυνση tier-giftampel.github.io/giftampel/app/. Λειτουργεί στον browser (π.χ. Safari) και με «Προσθήκη στην οθόνη Αφετηρίας» μπορεί να τοποθετηθεί σαν εφαρμογή. Περιέχει μόνο τη λίστα δηλητηρίων, τον έλεγχο γραμμωτού κώδικα και τις επαφές έκτακτης ανάγκης.
+
+- **Παροχή:** Η web app φορτώνεται, όπως και ο παρών ιστότοπος, μέσω GitHub Pages (βλ. σημείο 14). Για να λειτουργεί και χωρίς internet, ο browser σας αποθηκεύει τα αρχεία της εφαρμογής και τη λίστα δηλητηρίων στη συσκευή σας.
+- **Αποθηκεύονται στη συσκευή σας:** γλώσσα, σκύλος/γάτα, αν επιβεβαιώσατε την ειδοποίηση στην πρώτη εκκίνηση και οι **επαφές έκτακτης ανάγκης** σας. Τα στοιχεία αυτά βρίσκονται στη μνήμη του browser για αυτόν τον ιστότοπο. **Δεν υπάρχουν cookies.** Ο προγραμματιστής **δεν έχει πρόσβαση** σε αυτά. Μπορείτε να τα διαγράψετε διαγράφοντας τα δεδομένα ιστοτόπων στις ρυθμίσεις του browser (Safari: Ρυθμίσεις → Safari → Για προχωρημένους → Δεδομένα ιστοτόπων).
+- **Κάμερα:** Κατά τη σάρωση ο browser ζητά άδεια. Η εικόνα της κάμερας αναλύεται **μόνο στη συσκευή** για την ανάγνωση των ψηφίων. Ούτε αποθηκεύεται ούτε αποστέλλεται.
+- **Open Food Facts:** Όταν ελέγχετε έναν γραμμωτό κώδικα, ο browser σας ζητά τα δεδομένα του προϊόντος **απευθείας** από το Open Food Facts ή το Open Pet Food Facts (βλ. σημείο 4). Αποστέλλονται ο **γραμμωτός κώδικας** και τεχνικά απαραίτητα δεδομένα, όπως η **διεύθυνση IP** σας, η ημερομηνία και η ώρα και το συνηθισμένο αναγνωριστικό του browser σας. Οι εικόνες προϊόντων φορτώνονται από τους διακομιστές τους.
+- **Κλήση:** Το «Κλήση» μεταβιβάζει τον αριθμό στη λειτουργία τηλεφώνου της συσκευής σας.
+- Η web app **δεν περιέχει διαφημίσεις**, **ούτε trackers**, ούτε στατιστικά και **δεν φορτώνει γραμματοσειρές ή κώδικα τρίτων**.
+
+Νομική βάση: άρθ. 6 παρ. 1 στοιχ. β ΓΚΠΔ – η αναζήτηση γίνεται μόνο επειδή την ξεκινάτε εσείς. Η αποθήκευση στη συσκευή σας είναι απολύτως απαραίτητη για τη λειτουργία που ζητήσατε (§ 25 παρ. 2 αρ. 2 του γερμανικού TDDDG· άρθ. 5 παρ. 3 της Οδηγίας ePrivacy).
+
+### 20. Αλλαγές
 
 Όταν αλλάζει η εφαρμογή, η παρούσα πολιτική προσαρμόζεται αναλόγως. Ισχύει πάντα η έκδοση που δημοσιεύεται εδώ.
 
