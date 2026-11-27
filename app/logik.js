@@ -271,6 +271,34 @@
     return out;
   };
 
+  // ------------------------------------------------------------ Pflanzenerkennung (lateinische Namen)
+
+  function latNorm(s) {
+    if (s == null) return "";
+    return s.toLowerCase().replace(/×/g, " ").replace(/ x /g, " ").replace(/[^a-z ]/g, " ").replace(/\s+/g, " ").trim();
+  }
+
+  /** Einträge zu einem wissenschaftlichen Namen: zuerst genaue Art, sonst die Gattung. Höchste Stufe zuerst. */
+  Db.byLatin = function (scientificName, genus) {
+    var sci = latNorm(scientificName);
+    var parts = sci.split(" ");
+    var species = parts.length >= 2 ? parts[0] + " " + parts[1] : null;
+    var gen = genus != null && genus.length > 0 ? latNorm(genus).split(" ")[0] : (parts.length > 0 ? parts[0] : "");
+    var exact = [], byGenus = [];
+    for (var i = 0; i < Db.entries.length; i++) {
+      var e = Db.entries[i];
+      for (var j = 0; j < e.latin.length; j++) {
+        var n = latNorm(e.latin[j]);
+        if (n.indexOf(" ") > 0) {
+          if (species != null && n === species && exact.indexOf(e) < 0) exact.push(e);
+        } else if (n === gen && byGenus.indexOf(e) < 0) byGenus.push(e);
+      }
+    }
+    var out = exact.length === 0 ? byGenus : exact;
+    out.sort(function (a, b) { return Math.max(b.level[0], b.level[1]) - Math.max(a.level[0], a.level[1]); });
+    return out;
+  };
+
   // ================================================================ Analyzer
 
   var K_ENTRY = 0, K_DOGFOOD_FOR_CAT = 1, K_CATFOOD_FOR_DOG = 2, K_SALT = 3, K_FAT = 4, K_SUGAR = 5, K_COSMETIC = 6;
@@ -333,7 +361,23 @@
 
   function nonEmpty(s) { return s != null && s.trim().length > 0; }
 
+  function isPlant(p) { return p.plantLatin != null && String(p.plantLatin).trim().length > 0; }
+
+  /** Gespeicherte Pflanze: Bewertung allein über den lateinischen Namen und die Giftliste. */
+  function analyzePlant(p, animal) {
+    var r = { level: UNBEKANNT, petFood: false, petFoodOther: false, hasIngredients: false, cosmetic: false, plant: true, findings: [] };
+    var es = Db.byLatin(p.plantLatin, p.plantGenus);
+    for (var i = 0; i < es.length; i++) {
+      if (es[i].neutral) continue;
+      r.findings.push({ level: es[i].level[animal], kind: K_ENTRY, entry: es[i] });
+    }
+    r.findings.sort(function (a, b) { return b.level - a.level; });
+    for (i = 0; i < r.findings.length; i++) r.level = Math.max(r.level, r.findings[i].level);
+    return r;
+  }
+
   function analyze(p, animal) {
+    if (isPlant(p)) return analyzePlant(p, animal);
     var r = { level: UNBEKANNT, petFood: false, petFoodOther: false, hasIngredients: false, cosmetic: false, findings: [] };
     var text = "", i;
     if (p.name != null) text += p.name + " . ";
@@ -462,6 +506,7 @@
   }
 
   function components(p, animal) {
+    if (isPlant(p)) return [];
     var parts, i;
     var disp = p.ingredientsDisplay != null ? p.ingredientsDisplay : (p.ingredientTexts.length === 0 ? null : p.ingredientTexts[0]);
     if (disp != null) {
@@ -483,6 +528,91 @@
       out.push(c);
     }
     return out;
+  }
+
+  // ------------------------------------------------------------ Packungstext aufräumen (wie Analyzer.cleanIngredientText)
+
+  var START_MARKERS = ["zusammensetzung", "zutaten", "ingredients", "ingredienti", "composizione", "composition", "ingrédients"];
+  var END_MARKERS = ["analytische bestandteile", "analytische inhaltsstoffe", "inhaltsstoffe:", "zusatzstoffe",
+    "ernährungsphysiologische", "nährwert", "fütterungsempfehlung", "fütterungshinweis", "mindestens haltbar",
+    "vor wärme geschützt", "hergestellt für", "analytical constituents", "additives", "nutrition", "feeding guide",
+    "componenti analitici", "additivi", "valori nutrizionali", "da consumarsi"];
+  var BOILERPLATE = ["gebrauchsanweisung", "anwendung", "deckel", "schutzfolie", "etikett", "ärztlicher",
+    "aerztlicher", "kindern", "allergische reaktion", "verpackung", "entsorg", "nicht verschlucken", "augen", "hautkontakt",
+    "sicherheitshinweis", "achtung", "gefahr", "hersteller", "vertrieb", "inhalt:", "nettofüllmenge", "made in", "www.",
+    "p101", "p102", "p261", "p273", "p305", "p501", "instructions", "keep out of reach", "istruzioni", "tenere fuori"];
+  var CONTAINS_RX = /(?:^|[.:!;]\s*)(?:enth(?:ä|a|ä)lt|contains|contiene|contient)(?![\p{L}\p{N}])\s*:?\s*([^.]+)/giu;
+
+  function extractContains(t) {
+    var b = [], m;
+    CONTAINS_RX.lastIndex = 0;
+    while ((m = CONTAINS_RX.exec(t)) !== null) { var part = m[1].trim(); if (part.length) b.push(part); }
+    return b.length ? b.join(", ") : null;
+  }
+
+  function dropBoilerplate(t) {
+    var sentences = t.split(/(?<=[.!])\s+/), b = [];
+    for (var i = 0; i < sentences.length; i++) {
+      var l = sentences[i].toLowerCase(), junk = false;
+      for (var j = 0; j < BOILERPLATE.length; j++) if (l.indexOf(BOILERPLATE[j]) >= 0) { junk = true; break; }
+      if (!junk) b.push(sentences[i]);
+    }
+    var r = b.join(" ").trim();
+    return r.length ? r : t;
+  }
+
+  function looksLikePackagingText(t) {
+    var low = t.toLowerCase(), i;
+    for (i = 0; i < START_MARKERS.length; i++) if (low.indexOf(START_MARKERS[i] + ":") >= 0 || low.indexOf(START_MARKERS[i] + " :") >= 0) return true;
+    for (i = 0; i < END_MARKERS.length; i++) if (low.indexOf(END_MARKERS[i]) >= 0) return true;
+    CONTAINS_RX.lastIndex = 0;
+    if (CONTAINS_RX.test(t)) return true;
+    for (i = 0; i < BOILERPLATE.length; i++) if (low.indexOf(BOILERPLATE[i]) >= 0) return true;
+    return /\p{L}-\s*\n\s*\p{Ll}/u.test(low);
+  }
+
+  function detectPetFromText(raw) {
+    var n = " " + norm(raw) + " ";
+    var pet = containsAny(n, PET_HINTS) || n.indexOf("futtermittel") >= 0 || containsAny(n, DOG_WORDS) || containsAny(n, CAT_WORDS);
+    if (!pet) return -1;
+    var d = hasWord(n, DOG_SPECIES) || containsAny(n, DOG_WORDS), k = hasWord(n, CAT_SPECIES) || containsAny(n, CAT_WORDS);
+    if (d && !k) return PET_DOG;
+    if (k && !d) return PET_CAT;
+    return -1;
+  }
+
+  function cleanIngredientText(raw) {
+    if (raw == null) return "";
+    var t = raw.replace(/\r/g, "\n");
+    t = t.replace(/(\p{L})-\s*\n\s*(\p{Ll})/gu, "$1$2");
+    t = t.replace(/\s*\n\s*/g, " ").replace(/\s{2,}/g, " ").trim();
+    t = t.replace(/\)\s*,\s*-\s*/g, "), ").replace(/,\s*-\s+/g, ", ");
+    var low = t.toLowerCase(), start = -1, i;
+    for (i = 0; i < START_MARKERS.length; i++) {
+      var k = low.indexOf(START_MARKERS[i]);
+      if (k >= 0 && (start < 0 || k < start)) start = k;
+    }
+    if (start >= 0) {
+      var colon = t.indexOf(":", start);
+      if (colon >= 0 && colon - start < 30) { t = t.substring(colon + 1); low = low.substring(colon + 1); }
+    } else {
+      var household = extractContains(t);
+      if (household != null) return household;
+      t = dropBoilerplate(t);
+      low = t.toLowerCase();
+    }
+    var end = t.length;
+    for (i = 0; i < END_MARKERS.length; i++) {
+      var e = low.indexOf(END_MARKERS[i]);
+      if (e > 0 && e < end) end = e;
+    }
+    var sug = stripSuggestions(t).length;
+    if (sug < end) end = sug;
+    var foot = t.indexOf(". *");
+    if (foot > 0 && foot < end) end = foot;
+    t = t.substring(0, end).trim();
+    while (/[.,;]$/.test(t)) t = t.substring(0, t.length - 1).trim();
+    return t;
   }
 
   function isInternalCode(code) {
@@ -592,8 +722,31 @@
     SRC_OFF: SRC_OFF, SRC_OPFF: SRC_OPFF,
     newProduct: newProduct, analyze: analyze, components: components, petKind: petKind,
     splitIngredients: splitIngredients, stripSuggestions: stripSuggestions, isCosmetic: isCosmetic,
-    isInternalCode: isInternalCode, fmt: fmt, parseProduct: parseProduct, lookup: lookup
+    isInternalCode: isInternalCode, fmt: fmt, parseProduct: parseProduct, lookup: lookup,
+    isPlant: isPlant, cleanIngredientText: cleanIngredientText, looksLikePackagingText: looksLikePackagingText,
+    detectPetFromText: detectPetFromText, search: searchOnline
   };
+
+  /** Online-Suche nach Name/Marke (Suchdienst von Open Food Facts, erlaubt Abfragen aus dem Browser). */
+  function searchOnline(query, lang) {
+    var lc = LANG_CODES[lang];
+    var url = "https://search.openfoodfacts.org/search?page_size=30&langs=" + lc + "&q=" + encodeURIComponent(query) + "&fields=" + FIELDS + ",product_name_" + lc + ",ingredients_text_" + lc;
+    return fetch(url, { headers: { "Accept": "application/json" } }).then(function (res) {
+      if (!res.ok) throw new Error("HTTP " + res.status);
+      return res.json();
+    }).then(function (o) {
+      var out = [], hits = o && Array.isArray(o.hits) ? o.hits : [];
+      for (var i = 0; i < hits.length; i++) {
+        var j = hits[i];
+        if (Array.isArray(j.brands)) j.brands = j.brands.map(function (b) { return String(b).replace(/^[a-z]{2}:/, "").replace(/-/g, " "); }).join(", ");
+        var p = parseProduct(j, lang);
+        p.code = j.code ? String(j.code) : null;
+        p.source = SRC_OFF;
+        if (p.name != null || p.brand != null) out.push(p);
+      }
+      return out;
+    });
+  }
 
   global.Db = Db;
   global.Analyzer = Analyzer;
