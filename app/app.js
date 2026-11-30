@@ -8,7 +8,7 @@
   "use strict";
 
   var WEB = "https://tier-giftampel.github.io/giftampel/";
-  var VERSION = "2.0";
+  var VERSION = "2.1";
   var LANG_NAMES = ["Deutsch", "English", "Italiano", "Türkçe", "Ελληνικά"];
   var LANG_SHORT = ["DE", "EN", "IT", "TR", "EL"];
   var ANCHORS = ["#deutsch", "#english", "#italiano", "#turkce", "#ellinika"];
@@ -626,6 +626,7 @@
       + '<p class="small">' + esc(T("w_lite")) + '</p>'
       + '<button class="btn" id="disc">' + esc(T("menu_disclaimer")) + '</button>'
       + '<a class="btn" target="_blank" rel="noopener" href="' + WEB + 'datenschutz/' + anchor + '">' + esc(T("menu_privacy")) + '</a>'
+      + '<button class="btn" data-go="#impressum">' + esc(T("w_imprint")) + '</button>'
       + '<a class="btn" target="_blank" rel="noopener" href="' + WEB + 'kontakt/' + anchor + '">' + esc(T("menu_contact")) + '</a>'
       + '<a class="btn" target="_blank" rel="noopener" href="' + WEB + 'anleitung.pdf">' + esc(T("menu_manual")) + '</a>'
       + (Db.lang !== Db.DE ? '<p class="muted tiny">' + esc(T("manual_de_only")) + '</p>' : '')
@@ -645,6 +646,20 @@
     };
     document.getElementById("bsave").onclick = backupSave;
     document.getElementById("bload").onclick = backupLoad;
+  };
+
+  // Impressum (§ 18 Abs. 1 MStV) – steht in der App, damit es auch ohne Internet erreichbar ist
+  var IMPRINT = { name: "Luciano Santoro", street: "An der Froschlache 7", city: "67063 Ludwigshafen", mail: "lucianosantoro@kabelmail.de" };
+  GA.routes.impressum = function () {
+    GA.setBar(T("w_imprint"), true);
+    var anchor = ANCHORS[Db.lang];
+    h('<div class="card"><h2>' + esc(T("w_imprint")) + '</h2><p class="small">' + esc(T("w_imprint_resp")) + '</p>'
+      + '<p>' + esc(IMPRINT.name) + '<br>' + esc(IMPRINT.street) + '<br>' + esc(IMPRINT.city) + '<br>' + esc(T("w_imprint_country")) + '</p>'
+      + '<p>' + esc(T("w_imprint_mail")) + ': <a href="mailto:' + esc(IMPRINT.mail) + '">' + esc(IMPRINT.mail) + '</a></p>'
+      + '<p class="muted small">' + esc(T("w_imprint_private")) + '</p>'
+      + '<button class="btn" id="disc2">' + esc(T("menu_disclaimer")) + '</button>'
+      + '<a class="btn" target="_blank" rel="noopener" href="' + WEB + 'datenschutz/' + anchor + '">' + esc(T("menu_privacy")) + '</a></div>');
+    document.getElementById("disc2").onclick = function () { showDisclaimer(false); };
   };
 
   function backupSave() {

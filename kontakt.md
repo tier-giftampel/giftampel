@@ -35,7 +35,7 @@ Die Nutzung erfolgt auf eigene Verantwortung. Eine Haftung für Schäden aus der
 
 **Links zu anderen Webseiten:** Für die Inhalte verlinkter Seiten (z. B. Open Food Facts) sind ausschließlich deren Betreiber verantwortlich.
 
-[Datenschutzerklärung](../datenschutz/)
+[Datenschutzerklärung](../datenschutz/#deutsch) · [Impressum](../impressum/#deutsch)
 
 ---
 
@@ -67,7 +67,7 @@ L'uso è a proprio rischio. È esclusa ogni responsabilità per danni derivanti 
 
 **Link ad altri siti:** dei contenuti delle pagine collegate (ad es. Open Food Facts) sono responsabili esclusivamente i rispettivi gestori.
 
-[Informativa sulla privacy](../datenschutz/#italiano)
+[Informativa sulla privacy](../datenschutz/#italiano) · [Note legali](../impressum/#italiano)
 
 ---
 
@@ -99,7 +99,7 @@ Use at your own risk. Liability for damage resulting from the use of the app is 
 
 **Links to other websites:** the operators of linked pages (e.g. Open Food Facts) are solely responsible for their content.
 
-[Privacy policy](../datenschutz/#english)
+[Privacy policy](../datenschutz/#english) · [Legal notice](../impressum/#english)
 
 ---
 
@@ -131,7 +131,7 @@ Kullanım kendi sorumluluğunuzdadır. Uygulamanın kullanımından doğan zarar
 
 **Diğer web sitelerine bağlantılar:** Bağlantı verilen sayfaların (ör. Open Food Facts) içeriğinden yalnızca o sayfaların işletmecileri sorumludur.
 
-[Gizlilik politikası](../datenschutz/#turkce)
+[Gizlilik politikası](../datenschutz/#turkce) · [Künye](../impressum/#turkce)
 
 ---
 
@@ -163,4 +163,4 @@ E-mail: tier.giftampel@gmail.com
 
 **Σύνδεσμοι προς άλλους ιστότοπους:** Για το περιεχόμενο των συνδεδεμένων σελίδων (π.χ. Open Food Facts) ευθύνονται αποκλειστικά οι διαχειριστές τους.
 
-[Πολιτική απορρήτου](../datenschutz/#ellinika)
+[Πολιτική απορρήτου](../datenschutz/#ellinika) · [Στοιχεία εκδότη](../impressum/#ellinika)

@@ -3,7 +3,7 @@
  * Bei jeder neuen Version CACHE hochzählen, dann holt sich jedes Handy beim nächsten Öffnen die neuen Dateien.
  * Anfragen an Open Food Facts werden nicht zwischengespeichert.
  */
-var CACHE = "giftampel-web-2.0";
+var CACHE = "giftampel-web-2.1";
 var FILES = [
   "./", "index.html", "style.css", "logik.js", "fachlogik.js", "scanner.js", "speicher.js", "app.js",
   "produkte.js", "rezepte.js", "gassi.js", "tiere.js", "pflanze.js", "manifest.webmanifest",
